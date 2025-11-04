@@ -1,0 +1,18 @@
+<button (click)="doShowMessage()">Click Me</button>
+
+<div class="table-container">
+  <table class="fruit-table">
+    <thead>
+      <tr>
+        <th>Fruit Name</th>
+        <th>Color</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let fruit of fruits">
+        <td>{{ fruit.name}}</td>
+        <td>{{ fruit.color }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

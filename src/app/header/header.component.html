@@ -1,0 +1,21 @@
+<header class="header">
+  <div class="logo">
+    <a routerLink="/">{{ title }}</a>
+  </div>
+
+  <nav [class.open]="isMenuOpen" class="nav-links">
+    <!-- <a routerLink="/home" (click)="closeMenu()">Home</a>
+    <a routerLink="/about" (click)="closeMenu()">About</a>
+    <a routerLink="/contact" (click)="closeMenu()">Contact</a>
+    <a routerLink="/testbtn" (click)="closeMenu()">Click Button</a> -->
+    <a routerLink="/home" (click)="closeMenu()">Home</a>
+    <a routerLink="/about" (click)="closeMenu()">About</a>
+    <a routerLink="/contact" (click)="closeMenu()">Contact</a>
+  </nav>
+
+  <button class="menu-toggle" (click)="toggleMenu()" aria-label="Toggle menu">
+    <span class="bar">A</span>
+    <span class="bar">B</span>
+    <span class="bar">C</span>
+  </button>
+</header>

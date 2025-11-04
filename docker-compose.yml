@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  # Define your Angular app service
+  my-angular-app:
+    # Instructs Docker Compose to build the image using the Dockerfile in the current directory ('.')
+    build: .
+    # Assign a container name for easy reference (optional but recommended)
+    container_name: my-angular-app-container
+    # Map port 8080 on your host machine to port 80 in the container (where Nginx is running)
+    ports:
+      - "8080:80"
+    # Ensure the container automatically restarts if it crashes (for production)
+    restart: always
+    # Provide environment variables if your app needs them (optional)
+    environment:
+      - NODE_ENV=production

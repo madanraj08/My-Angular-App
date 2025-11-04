@@ -1,0 +1,48 @@
+<!-- <p>data-entry works!</p>
+<button (click)="doInsertRecord()">Insert Record</button>
+<button (click)="doUpdateRecord()">Update Record</button>
+<button (click)="doDeleteRecord()">Delete Record</button> -->
+
+<p>Data Entry</p>
+
+<div class="container mt-4">
+    <form #userform="ngForm" (submit)="doAdd()">
+    <div class="form-group">
+
+        <div class="mb-3">
+            <label for="userId" class="form-label">User ID</label>
+            <input [(ngModel)]="vUserid" #name='ngModel' id="vUserid" name="vUserid"><br>
+        </div>
+
+        <div class="mb-3">
+            <label for="userName" class="form-label">User Name</label>
+            <input [(ngModel)]="vUsername" name="vUsername"><br>
+        </div>
+
+        <div class="mb-3">
+            <label for="passwd" class="form-label">Password</label>
+            <input [(ngModel)]="vPasswd" name="vPassword"><br>
+        </div>
+
+
+        <div class="mb-3">
+            <label for="status" class="form-label">Status</label>
+            <select [(ngModel)]="vStatus" name="vStatus">
+                <option value="Active">Active</option>
+                <option value="Inactive">Inactive</option>
+                <option value="Pending">Pending</option>
+                <option value="Suspended">Suspended</option>
+            </select>
+        </div>
+        <!-- <input [(ngModel)]="vStatus" name="vStatus"><br> -->
+
+        <!-- Using type 'submit'-->
+        <button type="submit" name="submit">Add</button>
+
+        <!-- Using type 'button'-->
+        <button  type="button" (click)="doUpdate()">Update</button>
+        <button  type="button" (click)="doDeleteRecord()">Delete</button>
+    </div>
+ </form>
+</div>
+
